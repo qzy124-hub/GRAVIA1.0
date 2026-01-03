@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GRAVIA latest",
+  "description": "A 3D visualization of human emotional connections. Upload your daily thoughts, and let AI connect you with others globally who share similar feelings, forming a constellation of empathy.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
